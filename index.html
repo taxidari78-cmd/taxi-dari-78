@@ -1069,7 +1069,7 @@
       text-transform: uppercase;
     }
     .footer-links {
-      display: flex; gap: 24px; list-style: none;
+      display: flex; gap: 24px; list-style: none; flex-wrap: wrap; justify-content: center;
     }
     .footer-links a {
       text-decoration: none;
@@ -1104,6 +1104,9 @@
     .burger.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
     .burger.open span:nth-child(2) { opacity: 0; }
     .burger.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+    @media (max-width: 480px) {
+      .burger { top: calc(100% + 8px); transform: none; }
+    }
 
     .mobile-menu {
       display: none; position: fixed; inset: 0; z-index: 800;
@@ -3857,6 +3860,7 @@
         <ul class="footer-links">
           <li><a href="tel:+33681429680">06 81 42 96 80</a></li>
           <li><a href="https://wa.me/33681429680">WhatsApp</a></li>
+          <li><a href="mailto:contact@taxi-dari-78.com">contact@taxi-dari-78.com</a></li>
           <li><a href="/mentions-legales.html">Mentions Légales &amp; CGV</a></li>
           <li><a href="#" onclick="openPrivacy(); return false;">Politique de confidentialité</a></li>
           <li><a href="#" onclick="if(window.td78Cookies){td78Cookies.reopen();}return false;">Gérer les cookies</a></li>
